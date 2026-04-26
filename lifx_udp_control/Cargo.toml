@@ -1,0 +1,7 @@
+[package]
+name = "lifx_udp_control"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+byteorder = "1.4.3"
